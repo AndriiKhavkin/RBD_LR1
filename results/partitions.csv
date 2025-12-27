@@ -1,0 +1,4 @@
+topic,partitions,records_per_sec,avg_latency_ms,max_latency_ms
+der-part-10,10,59171.597633,5.33,264.0
+der-part-15,15,60790.273556,7.26,264.0
+der-part-20,20,57971.014493,5.83,258.0

@@ -1,0 +1,5 @@
+compression,topic,records_per_sec,avg_latency_ms,max_latency_ms
+none,der-comp-none,57636.887608,12.21,276.0
+snappy,der-comp-snappy,53050.397878,5.55,288.0
+lz4,der-comp-lz4,50505.050505,5.19,287.0
+zstd,der-comp-zstd,48780.487805,5.79,273.0
